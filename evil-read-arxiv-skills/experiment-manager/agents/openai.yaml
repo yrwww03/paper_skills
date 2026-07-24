@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experiment Manager"
+  short_description: "Controlled single-variable experiments: registry, comparison tables, duplicate detection"
+  default_prompt: "Use $experiment-manager to design, track, and compare experiments against a verified baseline."

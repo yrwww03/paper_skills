@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Reproduction"
+  short_description: "Gated 8-stage paper reproduction: smoke test → single category → full baseline → results alignment"
+  default_prompt: "Use $paper-reproduce to reproduce a paper baseline through gated stages."

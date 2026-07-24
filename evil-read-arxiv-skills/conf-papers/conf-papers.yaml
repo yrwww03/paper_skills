@@ -1,0 +1,36 @@
+# conf-papers skill 专用配置
+
+# 感兴趣的关键词（用于从顶会论文中筛选）
+keywords:
+  - "anomaly detection"
+  - "industrial anomaly"
+  - "visual anomaly"
+  - "industrial inspection"
+  - "PatchCore"
+  - "MVTec"
+  - "vision-language"
+  - "multimodal agent"
+  - "tool-using agent"
+  - "distribution shift"
+  - "selective prediction"
+  - "uncertainty calibration"
+
+# 排除的关键词
+excluded_keywords:
+  - "3D"
+  - "review"
+  - "workshop"
+  - "survey"
+  - "tutorial"
+  - "medical"
+
+# 默认搜索年份（命令行参数可覆盖）
+default_year: 2022
+
+# 默认搜索的会议（命令行参数可覆盖，大小写均支持）
+# 可选: CVPR, ICCV, ECCV, ICLR, AAAI, NeurIPS, ICML
+default_conferences:
+  - "CVPR"
+
+# 返回的论文数量
+top_n: 10
